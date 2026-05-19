@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ejercicio 6</title>
+</head>
+<body>
+ 
+  <script>
+    let nombre = prompt("¿Cuál es tu nombre?");
+    let anioNacimiento = Number(prompt("¿En qué año naciste?"));
+    let anioActual = new Date().getFullYear();
+    let edad = anioActual - anioNacimiento;
+ 
+    document.write("Hola, " + nombre + ". Tu edad aproximada es " + edad + " años.");
+  </script>
+ 
+</body>
+</html>
+ 
